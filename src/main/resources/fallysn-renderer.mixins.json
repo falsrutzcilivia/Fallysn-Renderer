@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.fallysn.renderer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "BlockEntityRenderManagerMixin",
+    "ChunkBuilderMixin",
+    "CloudRendererMixin",
+    "EntityRenderManagerMixin",
+    "FogRendererMixin",
+    "GameOptionsMixin",
+    "InGameHudMixin",
+    "LightmapTextureManagerMixin",
+    "ParticleManagerMixin",
+    "SkyRenderingMixin",
+    "SpriteAtlasTextureMixin",
+    "WeatherRenderingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
