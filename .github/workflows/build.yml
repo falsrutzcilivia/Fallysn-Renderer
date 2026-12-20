@@ -1,10 +1,8 @@
-name: Build Fallysn Renderer
+name: build
 
 on:
   push:
-    branches: [ main, master ]
-  pull_request:
-    branches: [ main, master ]
+    branches: [ "**" ]
   workflow_dispatch:
 
 jobs:
@@ -12,28 +10,26 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up JDK 21
+      - name: validate gradle wrapper
+        uses: gradle/actions/wrapper-validation@v4
+
+      - name: setup jdk
         uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
 
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
-
-      - name: Make gradlew executable
+      - name: make gradle wrapper executable
         run: chmod +x gradlew
 
-      - name: Build Mod with Gradle
+      - name: build
         run: ./gradlew build
 
-      - name: Upload Built Mod JAR
+      - name: capture build artifacts
         uses: actions/upload-artifact@v4
         with:
           name: fallysn-renderer-1.21.11
-          path: |
-            build/libs/*.jar
-            !build/libs/*-sources.jar
+          path: build/libs/*.jar
