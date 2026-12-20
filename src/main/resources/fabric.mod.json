@@ -5,7 +5,7 @@
   "name": "Fallysn Renderer",
   "description": "Zero-dependency deep rendering & FPS optimization mod for Fabric 1.21.11.",
   "authors": [
-    "Fallysn"
+    "Fals__"
   ],
   "icon": "assets/fallysn-renderer/icon.png",
   "environment": "client",
