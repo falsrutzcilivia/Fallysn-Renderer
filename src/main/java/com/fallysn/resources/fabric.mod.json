@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "fallysn-renderer",
+  "version": "${version}",
+  "name": "Fallysn Renderer",
+  "description": "Zero-dependency deep rendering & FPS optimization mod for Fabric 1.21.11.",
+  "authors": [
+    "Fallysn"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.fallysn.renderer.FallysnRendererClient"
+    ],
+    "modmenu": [
+      "com.fallysn.renderer.compat.FallysnModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "fallysn-renderer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
