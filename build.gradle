@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.9-SNAPSHOT'
+    id 'fabric-loom' version '1.14-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -11,7 +11,7 @@ base {
 }
 
 repositories {
-    maven { url = "https://maven.terraformersmc.com/" }
+    maven { url = "https://terraformersmc.com" }
 }
 
 dependencies {
